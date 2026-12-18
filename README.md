@@ -1,6 +1,6 @@
 # How to run the project
 
-**Prerequisites:** Python 3.14.10 and git
+**Prerequisites:** Python 3.11 or above and git
 
 ```bash
 git clone https://github.com/BiggestBonk/restful-booker-api-testing-python
@@ -36,6 +36,7 @@ This project is an automated API test suite for the Restful-Booker API, covering
 1. I recieved a very vague 404 where my requests weren't making it to the endpoint I'd hoped, but it was because I had included a trailing slash in the base_url
 2. I wound up getting frustrated by recieving a 403 when I ran my originally ran my update_booking test, but it due to the fact I was treating it the same as TypeScript, and wasn't passing the headers into the request itself.
 3. I accidentally passed data[token] when trying to pass it's value, when in reality I needed to pass data["token"]
+4. I made a lot of easy mistakes when creating the CI pipeline, which I wound up making a lot commits to fix. In future, I'll use the GitHub Actions VS code extension to verify my syntax is correct first, and run my tests locally to notice any inconsistencies before committing.
  
-## What I Want To Do Next
-I plan to create a CI pipeline for this project (as I did for the Playwright iteration) that runs on push, so that I can figure out the ins and outs of CI using Pytest.
+## What I Have Done Most Recently
+I have created a CI pipeline for this project (as I did for the Playwright iteration) that runs on push/on a schedule, and now understand the key differences between the setup for Python and Playwright (using Typescript) through a bit of trial and error.
