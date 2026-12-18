@@ -13,8 +13,8 @@ def base_url():
 def token(base_url):
     response = requests.post(f"{base_url}/auth",
     json={
-        "username":os.getenv("USERNAME"),
-        "password":os.getenv("PASSWORD"),
+        "username":os.getenv("BOOKER_USERNAME"),
+        "password":os.getenv("BOOKER_PASSWORD"),
     },
     )
     assert response.status_code == 200
